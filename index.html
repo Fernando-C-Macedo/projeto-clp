@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <title>EcoFord</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div id="icone-recicla">
+          <img src="assets/images/reciclavel.png" alt="Icone da Marca" />
+        </div>
+        <h2 id="titulo-header">EcoFord</h2>
+      </div>
+      <nav>
+        <a href="" style="color: var(--cor-titulos)">Painel</a>
+        <a href="">Histórico</a>
+        <a href="">Alertas</a>
+      </nav>
+
+      <div class="header-direita">
+        <div class="theme-switch-wrapper">
+          <label class="theme-switch" for="theme-toggle-checkbox">
+            <input type="checkbox" id="theme-toggle-checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="icone-user">
+          <img src="assets/images/user.png" alt="Icone da Marca" />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="dashboard-layout">
+        <div class="main-content-area">
+          <div id="apresentacao">
+            <div>
+              <h1 id="titulo-principal">
+                Visão Geral da Máquina de Reciclagem
+              </h1>
+              <p>
+                Monitore e controle em tempo real sua linha de processamento de
+                materiais recicláveis para máxima eficiência e desempenho
+                operacional.
+              </p>
+              <a href="#" class="btn-detalhes">Ver Detalhes da Máquina</a>
+            </div>
+
+            <img
+              src="assets/images/image.png"
+              alt="Imagem representativa Clp"
+            />
+          </div>
+
+          <section class="painel-metricas">
+            <div class="card-metrica card-status">
+              <h3>Status da Máquina</h3>
+              <span class="status-badge">Ativa</span>
+              <p>Estado operacional atual do sistema de reciclagem.</p>
+            </div>
+
+            <div class="card-metrica card-itens">
+              <h3>Itens Processados</h3>
+              <div class="icone-metrica">
+                <img src="assets/images/caixa.png" alt="Ícone Caixa" />
+              </div>
+              <span class="dado-principal">12.567</span>
+              <p>Total de itens processados desde o último ciclo.</p>
+            </div>
+
+            <div class="card-metrica card-tipo">
+              <h3>Tipo de Peça Identificada</h3>
+              <div class="icone-metrica">
+                <img src="assets/images/tipo-peca.png" alt="Ícone Garrafa" />
+              </div>
+              <span class="dado-principal">Plástico</span>
+              <p>Material da última peça identificada em tempo real.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="sidebar-area">
+          <div class="card-metrica card-controles">
+            <h3>Controles Remotos</h3>
+            <video id="webcam-feed" playsinline></video>
+            <div class="grupo-botoes">
+              <button id="btn-iniciar-cam" class="btn-controle btn-iniciar">
+                Iniciar
+              </button>
+              <button id="btn-pausar-cam" class="btn-controle btn-pausar">
+                Pausar
+              </button>
+              <button id="btn-parar-cam" class="btn-controle btn-parar">
+                Parar
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-coluna">
+          <h4>EcoFord</h4>
+          <p>
+            &copy; 2025 EcoFord. <br />
+            Todos os direitos reservados.
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Contato</h4>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:ecoford@gamil.com.br">ecoford@gamil.com.br</a>
+          </p>
+          <p>
+            <strong>Telefone:</strong>
+            <a href="tel:+5516997170432">+55 (16) 99717-0432</a>
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Redes Sociais</h4>
+          <div class="social-links">
+            <a href="#" title="Facebook">Fb</a>
+            <a href="#" title="Instagram">In</a>
+            <a href="#" title="LinkedIn">Lk</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/camera.js"></script>
+  </body>
+</html>
