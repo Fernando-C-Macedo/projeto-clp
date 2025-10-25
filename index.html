@@ -21,9 +21,9 @@
         <h2 id="titulo-header">EcoFord</h2>
       </div>
       <nav>
-        <a href="" style="color: var(--cor-titulos)">Painel</a>
-        <a href="">Histórico</a>
-        <a href="">Alertas</a>
+        <a href="index.html" style="color: var(--cor-titulos)">Painel</a>
+        <a href="historico.html">Histórico</a>
+        <a href="alertas.html">Alertas</a>
       </nav>
 
       <div class="header-direita">
@@ -41,70 +41,68 @@
 
     <main>
       <div class="dashboard-layout">
-        <div class="main-content-area">
-          <div id="apresentacao">
-            <div>
-              <h1 id="titulo-principal">
-                Visão Geral da Máquina de Reciclagem
-              </h1>
-              <p>
-                Monitore e controle em tempo real sua linha de processamento de
-                materiais recicláveis para máxima eficiência e desempenho
-                operacional.
-              </p>
-              <a href="#" class="btn-detalhes">Ver Detalhes da Máquina</a>
-            </div>
-
-            <img
-              src="assets/images/image.png"
-              alt="Imagem representativa Clp"
-            />
+        
+<div id="apresentacao">
+          <div>
+            <h1 id="titulo-principal">
+              Visão Geral da Máquina de Reciclagem
+            </h1>
+            <p>
+              Monitore e controle em tempo real sua linha de processamento de
+              materiais recicláveis para máxima eficiência e desempenho
+              operacional.
+            </p>
+            <a href="#" class="btn-detalhes">Ver Detalhes da Máquina</a>
           </div>
 
-          <section class="painel-metricas">
-            <div class="card-metrica card-status">
-              <h3>Status da Máquina</h3>
-              <span class="status-badge">Ativa</span>
-              <p>Estado operacional atual do sistema de reciclagem.</p>
-            </div>
-
-            <div class="card-metrica card-itens">
-              <h3>Itens Processados</h3>
-              <div class="icone-metrica">
-                <img src="assets/images/caixa.png" alt="Ícone Caixa" />
-              </div>
-              <span class="dado-principal">12.567</span>
-              <p>Total de itens processados desde o último ciclo.</p>
-            </div>
-
-            <div class="card-metrica card-tipo">
-              <h3>Tipo de Peça Identificada</h3>
-              <div class="icone-metrica">
-                <img src="assets/images/tipo-peca.png" alt="Ícone Garrafa" />
-              </div>
-              <span class="dado-principal">Plástico</span>
-              <p>Material da última peça identificada em tempo real.</p>
-            </div>
-          </section>
+          <img
+            src="assets/images/image.png"
+            alt="Imagem representativa Clp"
+          />
         </div>
 
-        <aside class="sidebar-area">
-          <div class="card-metrica card-controles">
-            <h3>Controles Remotos</h3>
-            <video id="webcam-feed" playsinline></video>
-            <div class="grupo-botoes">
-              <button id="btn-iniciar-cam" class="btn-controle btn-iniciar">
-                Iniciar
-              </button>
-              <button id="btn-pausar-cam" class="btn-controle btn-pausar">
-                Pausar
-              </button>
-              <button id="btn-parar-cam" class="btn-controle btn-parar">
-                Parar
-              </button>
-            </div>
+        
+<section class="painel-metricas">
+          <div class="card-metrica card-status">
+            <h3>Status da Máquina</h3>
+            <span class="status-badge">Ativa</span>
+            <p>Estado operacional atual do sistema de reciclagem.</p>
           </div>
-        </aside>
+
+          <div class="card-metrica card-itens">
+            <h3>Itens Processados</h3>
+            <div class="icone-metrica">
+              <img src="assets/images/caixa.png" alt="Ícone Caixa" />
+            </div>
+            <span class="dado-principal">12.567</span>
+            <p>Total de itens processados desde o último ciclo.</p>
+          </div>
+
+          <div class="card-metrica card-tipo">
+            <h3>Tipo de Peça Identificada</h3>
+            <div class="icone-metrica">
+              <img src="assets/images/tipo-peca.png" alt="Ícone Garrafa" />
+            </div>
+            <span class="dado-principal">Plástico</span>
+            <p>Material da última peça identificada em tempo real.</p>
+          </div>
+        </section>
+
+        
+<div class="card-metrica card-controles">
+          <h3>Câmera de Monitoramento</h3>
+          <video id="webcam-feed" playsinline autoplay muted></video>
+        </div>
+
+        
+<div class="card-metrica card-controle-velocidade">
+          <h3>Velocidade da Esteira</h3>
+          <div class="controle-slider">
+            <input type="range" id="velocidade-slider" name="velocidade" min="0" max="100" value="75" step="5"> <span id="velocidade-valor">75%</span>
+          </div>
+          <p class="slider-descricao">Ajuste a velocidade de operação da esteira principal.</p>
+        </div>
+
       </div>
     </main>
 
