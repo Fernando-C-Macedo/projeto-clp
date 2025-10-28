@@ -199,4 +199,61 @@ body.dark-mode .social-links a:hover { background-color: var(--cor-principal); c
   .main-content-area, .sidebar-area {
     display: contents;
   }
+} 
+
+.button {
+  background-color: #4ADE80;
+  width: 200px;
+  border-radius: 8px;
+  padding: 12px 24px;
+  color: #18181B;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px 0 rgba(74, 222, 128, 0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+  background-color: #34D399;
+  box-shadow: 0 6px 16px 0 rgba(74, 222, 128, 0.35);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  background-color: #10B981;
+  box-shadow: 0 2px 8px 0 rgba(74, 222, 128, 0.2);
+  transform: translateY(0);
+}
+.button-desligar {
+  background-color: #EF4444; /* Um vermelho vibrante */
+  border-radius: 8px;
+  width: 200px;
+  padding: 12px 24px;
+  color: #FFFFFF; /* Texto branco puro */
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px 0 rgba(239, 68, 68, 0.3); /* Sombra correspondente */
+  transition: all 0.2s ease-in-out;
+}
+
+.button-desligar:hover {
+  background-color: #DC2626; /* Vermelho um pouco mais escuro no hover */
+  box-shadow: 0 6px 16px 0 rgba(239, 68, 68, 0.35);
+  transform: translateY(-2px);
+}
+
+.button-desligar:active {
+  background-color: #B91C1C; /* Vermelho ainda mais escuro no clique */
+  box-shadow: 0 2px 8px 0 rgba(239, 68, 68, 0.2);
+  transform: translateY(0);
 }

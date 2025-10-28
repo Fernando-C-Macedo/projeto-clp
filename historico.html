@@ -1,11 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <title>EcoFord - Histórico</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/history.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div id="icone-recicla">
+          <img src="assets/images/reciclavel.png" alt="Icone da Marca" />
+        </div>
+        <h2 id="titulo-header">EcoFord</h2>
+      </div>
+      <nav>
+        <a href="index.html">Painel</a>
+        <a href="historico.html" style="color: var(--cor-titulos)">Histórico</a>
+        <a href="alertas.html">Alertas</a>
+      </nav>
+
+      <div class="header-direita">
+        <div class="theme-switch-wrapper">
+          <label class="theme-switch" for="theme-toggle-checkbox">
+            <input type="checkbox" id="theme-toggle-checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="icone-user">
+          <img src="assets/images/user.png" alt="Icone da Marca" />
+        </div>
+      </div>
+    </header>
+
+    <main class="container-historico">
+      <div class="titulo-pagina">
+        <h1>Histórico de Operações</h1>
+        <p>Revise e analise o desempenho passado da sua máquina de reciclagem.</p>
+      </div>
+
+      <div class="filtros-historico card-metrica">
+        <div class="filtro-item filtro-tipo">
+          <label for="tipo-item">Tipo de Item</label>
+          <select id="tipo-item">
+            <option value="todos">Todos Recicláveis</option>
+            <option value="plastico">Plástico</option>
+            <option value="metalico">Metálico</option>
+          </select>
+        </div>
+        <div class="filtro-item filtro-status">
+          <label for="tipo-status">Status da Operação</label>
+          <select id="tipo-status">
+            <option value="todos">Todos Status</option>
+            <option value="concluido">Concluído</option>
+            <option value="andamento">Em Andamento</option>
+            <option value="falha">Falha</option>
+          </select>
+        </div>
+        <button class="btn-filtrar">Aplicar Filtros</button>
+      </div>
+
+
+      <div class="registros-historico card-metrica">
+        <h2>Registros de Operações Recentes</h2>
+        <p>Visão detalhada das operações da máquina.</p>
+
+        <div class="tabela-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Data/Hora</th>
+                <th>Tipo de Item</th>
+                <th>Quantidade</th>
+                <th>Status</th>
+                <th>Detalhes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>15/01/2024 10:30</td>
+                <td>Metálico</td>
+                <td>250</td>
+                <td><span class="status-badge status-concluido">Concluído</span></td>
+                <td>Lote de alumínio processado com sucesso.</td>
+              </tr>
+              <tr>
+                <td>16/01/2024 11:45</td>
+                <td>Plástico</td>
+                <td>180</td>
+                <td><span class="status-badge status-andamento">Em Andamento</span></td>
+                <td>Processamento de garrafas PET iniciado.</td>
+              </tr>
+              <tr>
+                <td>16/01/2024 14:00</td>
+                <td>Vidro</td>
+                <td>300</td>
+                <td><span class="status-badge status-concluido">Concluído</span></td>
+                <td>Vidro verde separado e embalado.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-coluna">
+          <h4>EcoFord</h4>
+          <p>
+            &copy; 2025 EcoFord. <br />
+            Todos os direitos reservados.
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Contato</h4>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:ecoford@gamil.com.br">ecoford@gamil.com.br</a>
+          </p>
+          <p>
+            <strong>Telefone:</strong>
+            <a href="tel:+5516997170432">+55 (16) 99717-0432</a>
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Redes Sociais</h4>
+          <div class="social-links">
+            <a href="#" title="Facebook">Fb</a>
+            <a href="#" title="Instagram">In</a>
+            <a href="#" title="LinkedIn">Lk</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/dark-mode.js"></script>
+  </body>
 </html>

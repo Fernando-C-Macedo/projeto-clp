@@ -1,0 +1,321 @@
+/* --- Estilos da Página de Alertas e Notificações --- */
+
+.container-alertas {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.titulo-pagina {
+  margin-bottom: 30px;
+  text-align: center; /* Centraliza o título */
+}
+
+.titulo-pagina h1 {
+  font-size: 2.5rem; /* Um pouco maior para destaque */
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 10px;
+}
+
+.titulo-pagina p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+/* Estilos para os Filtros */
+.filtros-alertas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+  justify-content: flex-start; /* Alinha à esquerda */
+  margin-bottom: 30px;
+  padding: 20px 25px; /* Reuso do estilo do card-metrica para a aparência */
+}
+
+.filtros-alertas .filtro-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1; /* Permite que os itens cresçam */
+  min-width: 160px; /* Largura mínima para os dropdowns */
+}
+
+.filtros-alertas .filtro-item label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #495057;
+}
+
+.filtros-alertas .filtro-item select {
+  padding: 10px 15px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  background-color: #fff;
+  color: #212529;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 1em;
+  padding-right: 40px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filtros-alertas .filtro-item select:focus {
+  border-color: var(--cor-principal);
+  box-shadow: 0 0 0 3px rgba(102, 146, 250, 0.25);
+  outline: none;
+}
+
+.btn-limpar-filtros,
+.btn-gerar-relatorio {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s, background-color 0.2s;
+  white-space: nowrap; /* Evita que o texto quebre */
+  margin-top: 25px; /* Alinha com os dropdowns */
+}
+
+.btn-limpar-filtros {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.btn-limpar-filtros:hover {
+  opacity: 0.9;
+  background-color: #dee2e6;
+}
+
+.btn-gerar-relatorio {
+  background-color: var(--cor-principal);
+  color: #ffffff;
+}
+
+.btn-gerar-relatorio:hover {
+  opacity: 0.9;
+}
+
+/* Lista de Cards de Alertas */
+.lista-alertas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* 300px cards */
+  gap: 20px;
+}
+
+.card-alerta {
+  /* Reusa estilos de card-metrica do style.css */
+  display: flex;
+  flex-direction: column;
+}
+
+.alerta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.alerta-header h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #212529;
+  margin: 0;
+}
+
+.badge-severidade {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap; /* Garante que o texto não quebre */
+}
+
+.badge-severidade.critico { background-color: #f8d7da; color: #842029; }
+.badge-severidade.aviso { background-color: #fff3cd; color: #664d03; }
+.badge-severidade.informativo { background-color: #d1ecf1; color: #0c5460; }
+
+
+.alerta-descricao {
+  font-size: 0.9rem;
+  color: #6c757d;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  flex-grow: 1; /* Para empurrar as ações para baixo */
+}
+
+.alerta-detalhes p {
+  font-size: 0.85rem;
+  color: #495057;
+  margin: 5px 0;
+}
+
+.alerta-detalhes strong {
+  color: #212529;
+  font-weight: 700;
+}
+
+.badge-status {
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.badge-status.novo { background-color: #e0f7fa; color: #00838f; } /* Ciano claro */
+.badge-status.reconhecido { background-color: #e6e6e6; color: #495057; }
+.badge-status.resolvido { background-color: #d1e7dd; color: #0f5132; }
+.badge-status.em-andamento { background-color: #fff3cd; color: #664d03; }
+
+.alerta-acoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 15px; /* Um pouco de espaço antes do footer das ações */
+  border-top: 1px solid #e9ecef; /* Separador sutil */
+}
+
+.alerta-acoes .btn-acao,
+.alerta-acoes .btn-resolver {
+  background-color: var(--cor-principal);
+  color: #ffffff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.alerta-acoes .btn-acao:hover,
+.alerta-acoes .btn-resolver:hover {
+  opacity: 0.9;
+}
+
+.alerta-acoes .btn-resolver {
+  background-color: #28a745; /* Verde para resolver */
+}
+.alerta-acoes .btn-resolver:hover {
+  background-color: #218838;
+}
+
+.alerta-acoes .btn-icone {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%; /* Faz o hover ficar redondo */
+  transition: background-color 0.2s;
+}
+
+.alerta-acoes .btn-icone:hover {
+  background-color: #f1f3f5;
+}
+
+.alerta-acoes .btn-icone img {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle; /* Alinha o ícone */
+  opacity: 0.7; /* Ícone um pouco mais suave */
+}
+
+/* --- Dark Mode para Alertas (alerts.css) --- */
+
+body.dark-mode .titulo-pagina h1,
+body.dark-mode .alerta-header h3,
+body.dark-mode .alerta-detalhes strong {
+  color: #ffffff;
+}
+
+body.dark-mode .titulo-pagina p,
+body.dark-mode .filtros-alertas .filtro-item label,
+body.dark-mode .alerta-descricao,
+body.dark-mode .alerta-detalhes p {
+  color: #adb5bd;
+}
+
+body.dark-mode .filtros-alertas .filtro-item select {
+  background-color: #2a2d3a;
+  border-color: #495057;
+  color: #f8f9fa;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23adb5bd' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E"); /* Seta para dark mode */
+}
+
+body.dark-mode .btn-limpar-filtros {
+  background-color: #495057;
+  color: #f8f9fa;
+}
+
+body.dark-mode .btn-limpar-filtros:hover {
+  background-color: #6c757d;
+}
+
+/* Dark mode para os badges de severidade e status */
+body.dark-mode .badge-severidade.critico { background-color: #842029; color: #f8d7da; }
+body.dark-mode .badge-severidade.aviso { background-color: #664d03; color: #fff3cd; }
+body.dark-mode .badge-severidade.informativo { background-color: #0c5460; color: #d1ecf1; }
+
+body.dark-mode .badge-status.novo { background-color: #00838f; color: #e0f7fa; }
+body.dark-mode .badge-status.reconhecido { background-color: #495057; color: #e6e6e6; }
+body.dark-mode .badge-status.resolvido { background-color: #0f5132; color: #d1e7dd; }
+body.dark-mode .badge-status.em-andamento { background-color: #664d03; color: #fff3cd; }
+
+
+body.dark-mode .alerta-acoes {
+  border-top-color: #343a40;
+}
+
+body.dark-mode .alerta-acoes .btn-icone:hover {
+  background-color: #343a40;
+}
+
+body.dark-mode .alerta-acoes .btn-icone img {
+  filter: invert(1); /* Inverte a cor do ícone para se destacar no dark mode */
+  opacity: 0.8;
+}
+
+
+/* --- Responsividade para Alertas --- */
+@media (max-width: 768px) {
+  .titulo-pagina h1 {
+    font-size: 2rem;
+  }
+  .titulo-pagina p {
+    font-size: 0.9rem;
+  }
+  .filtros-alertas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filtros-alertas .filtro-item {
+    min-width: auto;
+  }
+  .btn-limpar-filtros,
+  .btn-gerar-relatorio {
+    margin-top: 10px;
+    width: 100%;
+  }
+  .lista-alertas {
+    grid-template-columns: 1fr; /* Empilha os cards em telas pequenas */
+  }
+}
+
+@media (max-width: 480px) {
+  .filtros-alertas .filtro-item {
+    min-width: 100%; /* Garante que preencham todo o espaço */
+  }
+}

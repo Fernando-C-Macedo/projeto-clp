@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <title>EcoFord - Alertas</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/alerts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div id="icone-recicla">
+          <img src="assets/images/reciclavel.png" alt="Icone da Marca" />
+        </div>
+        <h2 id="titulo-header">EcoFord</h2>
+      </div>
+      <nav>
+        <a href="index.html">Painel</a>
+        <a href="historico.html">Histórico</a>
+        <a href="alertas.html" style="color: var(--cor-titulos)">Alertas</a>
+      </nav>
+
+      <div class="header-direita">
+        <div class="theme-switch-wrapper">
+          <label class="theme-switch" for="theme-toggle-checkbox">
+            <input type="checkbox" id="theme-toggle-checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="icone-user">
+          <img src="assets/images/user.png" alt="Icone da Marca" />
+        </div>
+      </div>
+    </header>
+
+    <main class="container-alertas">
+      <div class="titulo-pagina">
+        <h1>Alertas e Notificações</h1>
+        <p>Visão geral e gerenciamento de todos os eventos e avisos do sistema.</p>
+      </div>
+
+     
+      <div class="lista-alertas">
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Falha no Sensor</h3>
+            <span class="badge-severidade critico">Crítico</span>
+          </div>
+          <p class="alerta-descricao">O sensor de proximidade da esteira de entrada não responde.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> ERR-001</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 14:30</p>
+            <p><strong>Status:</strong> <span class="badge-status novo">Novo</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-acao">Reconhecer</button>
+          </div>
+        </div>
+
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Sobrecarga do Motor</h3>
+            <span class="badge-severidade aviso">Aviso</span>
+          </div>
+          <p class="alerta-descricao">Motor da unidade de compressão operando acima da capacidade nominal.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> WRN-002</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 14:25</p>
+            <p><strong>Status:</strong> <span class="badge-status novo">Novo</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-acao">Reconhecer</button>
+          </div>
+        </div>
+
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Manutenção Programada</h3>
+            <span class="badge-severidade informativo">Informativo</span>
+          </div>
+          <p class="alerta-descricao">Próxima manutenção preventiva agendada para 2024.08.01.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> INF-003</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 14:00</p>
+            <p><strong>Status:</strong> <span class="badge-status resolvido">Resolvido</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-acao">Reconhecer</button>
+          </div>
+        </div>
+
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Atolamento de Material</h3>
+            <span class="badge-severidade critico">Crítico</span>
+          </div>
+          <p class="alerta-descricao">Material detectado bloqueando a saída da unidade de triagem.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> ERR-004</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 13:55</p>
+            <p><strong>Status:</strong> <span class="badge-status novo">Novo</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-acao">Reconhecer</button>
+          </div>
+        </div>
+
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Baixa Pressão Hidráulica</h3>
+            <span class="badge-severidade aviso">Aviso</span>
+          </div>
+          <p class="alerta-descricao">Pressão no sistema hidráulico está abaixo do limiar operacional seguro.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> WRN-005</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 13:40</p>
+            <p><strong>Status:</strong> <span class="badge-status em-andamento">Em Andamento</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-resolver">Resolver</button>
+          </div>
+        </div>
+
+        <div class="card-alerta card-metrica">
+          <div class="alerta-header">
+            <h3>Falha no Sistema de Visão</h3>
+            <span class="badge-severidade critico">Crítico</span>
+          </div>
+          <p class="alerta-descricao">Câmera de identificação de material não está transmitindo dados.</p>
+          <div class="alerta-detalhes">
+            <p><strong>Código:</strong> ERR-006</p>
+            <p><strong>Hora:</strong> 26 de jul. de 2024, 13:35</p>
+            <p><strong>Status:</strong> <span class="badge-status novo">Novo</span></p>
+          </div>
+          <div class="alerta-acoes">
+            <button class="btn-acao">Reconhecer</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-coluna">
+          <h4>EcoFord</h4>
+          <p>
+            &copy; 2025 EcoFord. <br />
+            Todos os direitos reservados.
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Contato</h4>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:ecoford@gamil.com.br">ecoford@gamil.com.br</a>
+          </p>
+          <p>
+            <strong>Telefone:</strong>
+            <a href="tel:+5516997170432">+55 (16) 99717-0432</a>
+          </p>
+        </div>
+        <div class="footer-coluna">
+          <h4>Redes Sociais</h4>
+          <div class="social-links">
+            <a href="#" title="Facebook">Fb</a>
+            <a href="#" title="Instagram">In</a>
+            <a href="#" title="LinkedIn">Lk</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/dark-mode.js"></script>
+  </body>
+</html>
