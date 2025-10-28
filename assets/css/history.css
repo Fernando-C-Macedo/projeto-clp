@@ -1,0 +1,234 @@
+/* --- Estilos da Página de Histórico --- */
+
+.container-historico {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.titulo-pagina {
+  margin-bottom: 30px;
+}
+
+.titulo-pagina h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #212529; /* Cor padrão, o style.css cuida do dark mode se houver */
+  margin-bottom: 5px;
+}
+
+.titulo-pagina p {
+  font-size: 1rem;
+  color: #6c757d; /* Cor padrão */
+}
+
+/* Filtros */
+.filtros-historico {
+  /* Herda .card-metrica de style.css para fundo, sombra, padding, etc. */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: flex-start;
+  margin-bottom: 30px;
+  padding: 20px 25px;
+}
+
+.filtro-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+  min-width: 180px;
+}
+
+.filtro-item label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #495057; /* Cor padrão */
+}
+
+.filtro-item input[type="text"],
+.filtro-item select {
+  padding: 12px 15px;
+  border: 1px solid #ced4da; /* Cor padrão */
+  border-radius: 8px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.95rem;
+  background-color: #fff; /* Cor padrão */
+  color: #212529; /* Cor padrão */
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.filtro-item input[type="text"]:focus,
+.filtro-item select:focus {
+  border-color: var(--cor-principal);
+  box-shadow: 0 0 0 3px rgba(102, 146, 250, 0.25);
+  outline: none;
+}
+
+.filtro-item select {
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 1em;
+  padding-right: 40px;
+}
+
+.btn-filtrar {
+  background-color: var(--cor-principal);
+  color: #ffffff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.btn-filtrar:hover {
+  opacity: 0.85;
+}
+
+
+
+.registros-historico h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #212529; /* Cor padrão */
+  margin-bottom: 5px;
+}
+
+.registros-historico p {
+  font-size: 0.95rem;
+  color: #6c757d; /* Cor padrão */
+  margin-bottom: 25px;
+}
+
+.tabela-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+thead th {
+  background-color: #f8f9fa; /* Cor padrão */
+  color: #495057; /* Cor padrão */
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 2px solid #dee2e6; /* Cor padrão */
+}
+
+tbody td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #dee2e6; /* Cor padrão */
+  color: #212529; /* Cor padrão */
+  vertical-align: middle;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: #f1f3f5; /* Cor padrão */
+}
+
+/* Status Badges na Tabela */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.status-concluido { background-color: #d1e7dd; color: #0f5132; }
+.status-andamento { background-color: #fff3cd; color: #664d03; }
+.status-falha { background-color: #f8d7da; color: #842029; }
+
+/* --- Dark Mode para Histórico (Sobrescreve cores padrão se necessário) --- */
+/* Se os estilos de dark mode no style.css já cobrem isso, não precisa repetir */
+/* Mas se quiser garantir ou ter cores específicas aqui: */
+
+body.dark-mode .titulo-pagina h1,
+body.dark-mode .registros-historico h2 {
+  color: #ffffff;
+}
+
+body.dark-mode .titulo-pagina p,
+body.dark-mode .registros-historico p {
+  color: #adb5bd;
+}
+
+body.dark-mode .filtro-item label {
+  color: #ced4da;
+}
+
+body.dark-mode .filtro-item input[type="text"],
+body.dark-mode .filtro-item select {
+  background-color: #2a2d3a;
+  border-color: #495057;
+  color: #f8f9fa;
+}
+
+body.dark-mode .filtro-item input[type="text"]:focus,
+body.dark-mode .filtro-item select:focus {
+  border-color: var(--cor-principal);
+  box-shadow: 0 0 0 3px rgba(102, 146, 250, 0.35);
+}
+
+body.dark-mode .filtro-item select {
+   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23adb5bd' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E");
+}
+
+body.dark-mode thead th {
+  background-color: #212529;
+  color: #adb5bd;
+  border-bottom-color: #495057;
+}
+
+body.dark-mode tbody td {
+  border-bottom-color: #343a40;
+  color: #f8f9fa;
+}
+
+body.dark-mode tbody tr:hover {
+  background-color: #343a40;
+}
+
+body.dark-mode .status-concluido { background-color: #198754; color: #ffffff;}
+body.dark-mode .status-andamento { background-color: #ffc107; color: #000000;}
+body.dark-mode .status-falha { background-color: #dc3545; color: #ffffff;}
+
+/* --- Responsividade para Filtros --- */
+@media (max-width: 768px) {
+  .filtros-historico {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filtro-item {
+    min-width: auto;
+  }
+  .btn-filtrar {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+  }
+}
